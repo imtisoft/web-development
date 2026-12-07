@@ -10,19 +10,104 @@
     <p>This is a demo for Arrays in Javascript by imti</p>
     <script>
         // Creating an array
-const fruits = ["apple", "banana", "cherry"];
+const fruits = ["apple", "banana", "cherry", "date", "elderberry"];
 
 // Accessing elements
-console.log(fruits[0]);      // 
-console.log(fruits.length);  // 
-
+document.write(fruits[2]);      // Output: cherry
+document.write("<br>");
+document.write(fruits.at(-1));      // Output: elderberry
+document.write("<br>");
+document.write(fruits.length);  // Output: 5
+//console.log(fruits[0]);      // 
+//console.log(fruits.length);  // 
+document.write("<br>");
 // Modifying an element
 fruits[1] = "blueberry";
-console.log(fruits); 
+
+// add new element
+fruits.push("fig"); // Adding an element at the end
+document.write("<br>");
+document.write(fruits); 
+
+// remove an element
+fruits.pop(); // Removing the last element
+document.write("<br>");
+document.write(fruits);
 
 
+const grid = [
+  [1, 2, 3],
+  [4, 5, 6],
+  [7, 8, 9]
+];
 
-// complete the remaining examples
+document.write("<br>");
+document.write(grid[2][1]); // Output: 8
+document.write("<br>");
+
+grid[1][2] = 69; // Modifying an element
+
+for (let i = 0; i < grid.length; i++) {
+  for (let j = 0; j < grid[i].length; j++) {
+    document.write(" "+grid[i][j]); // Output: 1, 2, 3, 4, 5, 6, 7, 8, 9
+    
+  }
+  document.write("<br>");
+}
+
+const numbers = [ 4, 6, 2, 8, 1, 3];
+const doubled = numbers.map(function(num) {
+  return num * num;
+});
+document.write("<br>");
+document.write(doubled); // Output: 
+document.write("<br>");
+document.write("Given Array is: "+numbers);
+numbers.sort();
+document.write("<br>");
+document.write("Sorted Array is: "+numbers); // Output: 1, 2, 3, 4, 6, 8
+
+
+document.write("<br>");
+
+console.log("Foreach Example");
+const colors=['red','green','blue','yellow'];
+colors.forEach((clr)=>{
+console.log(clr);
+}
+);
+
+for(const [index,color] of colors.entries()){
+console.log(`${index}:${color}`);
+}
+
+const fruits2 = ["apple", "banana"];
+const veggies = ["carrot", "spinach"];
+const grains = ["rice"];
+const food=fruits2.concat(veggies,grains);
+console.log(food);
+
+const elements = ["Fire", "Air", "Water", "Earth", "Metal", "Wood"];
+console.log(elements.join(" - ")); // Output: Fire - Air - Water
+//console.log(elements.reverse());
+console.log(fruits.reverse());
+console.log(elements.slice(2, 5)); 
+
+
+const fruitsNew = ["Apple", "Banana", "Cherry"];
+
+const firstFruit = fruitsNew.shift();
+
+console.log(firstFruit);
+console.log(fruitsNew);
+
+
+const nums = [5,7,8,9];
+const len=nums.unshift(1,2);
+console.log(nums); 
+console.log(len);
+
+    </script>
 
     </script>
 </body>

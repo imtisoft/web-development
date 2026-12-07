@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    </head>
+    <body>
+    <h1>Events in JavaScript</h1>
+    <div class="container">
+    <div class="form-field">
+  <div class="switch">
+    <input type="checkbox" value="" id="switchMdLabel" role="switch" switch onclick="changeColor()">
+  </div>
+  <label for="switchMdLabel">Enable Dark Mode</label>
+</div>
+</div>
+    <button id="btn" onclick="clickMe()">Click Me</button>
+    <img id="myImg" src="images/monitor.jpeg" ondblclick="clickImage()" height="100px" width="100px"/>
+
+
+    <script>
+        const btnEvnt = document.getElementById("btn");
+        //const img = document.getElementById("myImg");
+        // img.addEventListener("dblclick", function() {
+        //     window.alert("Image Double Clicked!");
+        // });
+
+        // btnEvnt.onclick = function() {
+        //     window.alert("Button Clicked!");
+        // };
+
+        function clickMe() {
+            window.alert("Button Clicked!");
+        }
+
+        function clickImage() {
+            window.alert("Image Clicked!");
+        }
+
+        function changeColor() {
+            if(document.body.style.backgroundColor === "black") {
+                document.body.style.backgroundColor = "white";
+                document.getElementsByTagName("h1")[0].style.color = "black";
+                document.getElementsByTagName("label")[0].style.color = "black";
+            } else {
+                document.body.style.backgroundColor = "black";
+                document.getElementsByTagName("h1")[0].style.color = "white";
+                document.getElementsByTagName("label")[0].style.color = "white";
+            }
+
+            // const body = document.body;
+            // body.style.backgroundColor = "lightblue";
+        }
+    </script>
+    </body>
+</html>
