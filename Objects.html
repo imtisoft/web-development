@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+        const user={
+            name: "Aarav",
+            age: 25,
+            isDeveloper: true,
+                greet: function() {
+                    console.log("Hello, " + this.name);
+                }    
+        }
+
+        console.log(user.name); // Output: Aarav
+        console.log(user.age); // Output: 25
+        console.log(user.isDeveloper); // Output: true
+        user.greet(); // Output: Hello, Aarav
+        user.name="Sachin Sonu";
+        console.log(user.name.toLowerCase()); // Output: Sachin
+        console.log(user.name.length); // Output: 6
+        console.log(user.name.lastIndexOf("n")); // Output: 4
+        console.log(user.name.substr(7,4));
+
+
+        // Date
+        const now = new Date();
+        console.log(now); // Output: Current date in readable format
+        const FY = now.getFullYear();
+        console.log(FY); // Output: Current year (e.g., 2024)
+        
+    </script>
+</body>
+</html>

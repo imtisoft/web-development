@@ -10,6 +10,7 @@
     </head>
     <body>
     <h1>Events in JavaScript</h1>
+    <button id="print" class="btn btn-success" onclick="window.print()">Print</button>
     <div class="container">
     <div class="form-field">
   <div class="switch">
@@ -21,8 +22,26 @@
     <button id="btn" onclick="clickMe()">Click Me</button>
     <img id="myImg" src="images/monitor.jpeg" ondblclick="clickImage()" height="100px" width="100px"/>
 
+    <div class="container">
+    <div id="box" style="width: 150px; height: 150px; background-color: lightgray;">
+    Hover over me
+    </div>
+    </div>
 
     <script>
+        
+        const box = document.getElementById("box");
+
+        box.addEventListener("mouseover", () => {
+                box.style.backgroundColor = "red";
+                box.style.color = "white";
+            });
+
+            box.addEventListener("mouseout", () => {
+                box.style.backgroundColor = "lightgray";
+                box.style.color = "red";
+            });
+
         const btnEvnt = document.getElementById("btn");
         //const img = document.getElementById("myImg");
         // img.addEventListener("dblclick", function() {
